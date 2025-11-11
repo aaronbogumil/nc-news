@@ -1,0 +1,42 @@
+ul {
+  list-style-type: none;
+}
+.articles {
+  margin: 1vw;
+  display: flex;
+  outline:auto;
+}
+.articleImages {
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+}
+.central-list {
+  height: 25vw;
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+  margin: 1vw;
+  line-height: 4vw;
+}
+button:hover{
+  color: aqua;
+}
+button {
+  background-color: rgb(65, 0, 150);
+
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  color: rgb(67, 137, 243);
+  text-decoration: double;
+  width: 6vw;
+  min-width: 1vw;
+}
+h1{
+  align-self:center
+}
