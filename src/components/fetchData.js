@@ -1,17 +1,16 @@
 import { useEffect, useState, useParams } from "react";
 
-export default function fetchData() {
-  const url = "https://northcoders-news-be-590o.onrender.com";
-  const params = useParams||"/api/articles"
-  console.log(params)
+export default function fetchData(articleID = '') {
+  
+  const url = 'https://northcoders-news-be-590o.onrender.com/api/articles/';
   const [fetchData, setFetchData] = useState([]);
+  
   useEffect(() => {
-    fetch(url + params)
+    fetch(url)
       .then((res) => {
         return res.json();
       })
       .then(({ articles }) => {
-        console.log(articles);
         setFetchData(articles);
         return articles;
       });
